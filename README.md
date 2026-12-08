@@ -1,6 +1,6 @@
 # BoRegionBench — Reproducibility Materials
 
-This repository contains evaluation code, benchmark configurations, split manifests, processed record definitions and stored results supporting BoRegionBench. The main evaluation uses 896 records from the cited public PVT compilation. The source-value sensitivity is identified separately.
+This repository contains evaluation code, benchmark configurations, split manifests, processed record definitions and stored results supporting BoRegionBench. The task predicts the reported oil formation volume factor, Bo (rb/STB), from the recorded gas-oil ratio, oil and gas relative densities, temperature and derived API gravity. The main evaluation uses 896 records from version 1 of the cited public PVT compilation. The source-value sensitivity is identified separately.
 
 ## Entries
 
@@ -22,7 +22,11 @@ The same material directory contains the fixed-model, source-selected optimizati
 
 ## Source definitions
 
-`source_evidence/EIGHT_SOURCE_DEFINITION_REGISTER.csv` distinguishes source-level definitions, record correspondence and oil identities. Generated source-field tables and graded correspondences support the African record mapping; publication references are in `SOURCE_REFERENCES.md`. Matos Table19 is a source inventory. The complete eight-region/20-split results remain the principal comparison.
+The eight retained source groups are Africa (339), Alaska (24), Malaysia (93), Middle East (a) (160), Middle East (b) (22), North Sea (41), Pakistan (166) and United Arab Emirates (51). The regional labels define source-group holdouts. The Middle East suffixes distinguish the separately tabulated sources; the original identity and reuse of the 22 Middle East (b) records remain a record-provenance question.
+
+[`source_evidence/EIGHT_SOURCE_DEFINITION_REGISTER.csv`](source_evidence/EIGHT_SOURCE_DEFINITION_REGISTER.csv) distinguishes publication-level measurement definitions, record correspondence and oil identities. The response is the reported compilation Bo. The source literature uses source-specific bubble-point endpoints, gas-oil ratios and gas-gravity preparation conventions, described in [`DATA_SOURCE.md`](DATA_SOURCE.md) and [`SOURCE_REFERENCES.md`](SOURCE_REFERENCES.md). The African correspondence uses observed flash bubble-point Bo; its first 247 records carry first-stage producing gas-oil ratio and separator gas gravity, and its remaining 92 carry total producing gas-oil ratio and dissolved/total gas gravity. Generated source-field tables preserve measured bubble-point pressures separately. Pakistan's source describes 166 measurements from 22 oil samples. Original oil identifiers provide the additional correspondence needed for oil-level grouping. Matos Table 19 supplies a bibliographic source inventory. The main twenty-split comparison retains the reported compilation fields.
+
+The Africa:75 sensitivity changes only gas relative density from 0.876 to the source value 0.676. Its saved results cover the first regional split and the eight default physical-cell holdouts, separately from the main twenty-split grids.
 
 ## Environment
 

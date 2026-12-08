@@ -4371,8 +4371,8 @@
   },
   {
     "path": "DATA_SOURCE.md",
-    "size": 702,
-    "sha256": "bf0f232eaec77a6710474a34c4fff2c3c6ac22f9addcd8a15d2a3c4d4ff79006"
+    "size": 2840,
+    "sha256": "ce4670d98da45bcc476459143831469ba8efe4a17a20e666cf000720837545ab"
   },
   {
     "path": "evidence/LABEDI_FULL_RECORD_CORRESPONDENCE.csv",
@@ -4396,8 +4396,8 @@
   },
   {
     "path": "README.md",
-    "size": 2799,
-    "sha256": "836a661811f9908a177848a0fd3c22b49494cef7106ab80ba8a414cef84b9360"
+    "size": 4301,
+    "sha256": "3ba9861d61b91a95f861034f134add60e6c06e8ef2cfbe6bd86687e0eab95b66"
   },
   {
     "path": "records/AFRICA75_RUN.json",
@@ -4951,8 +4951,8 @@
   },
   {
     "path": "source_evidence/EIGHT_SOURCE_DEFINITION_REGISTER.csv",
-    "size": 7314,
-    "sha256": "48b14f4967f8c4c314d305a1ad1df703225646744ded2b9f25db3ec33ddec17e"
+    "size": 7756,
+    "sha256": "0f8f766dadcde3c476d8663a2fa34cf5d73807fc5f962a4c1d019199d2c60040"
   },
   {
     "path": "source_evidence/LABEDI_AFRICA_339_SOURCE_INDEX.csv",
@@ -4971,8 +4971,8 @@
   },
   {
     "path": "SOURCE_REFERENCES.md",
-    "size": 2136,
-    "sha256": "52814d0f4664f78907e2285ef83440d32147c1df2cf44d741c6725e02ac00932"
+    "size": 9129,
+    "sha256": "be5e9123604a59eb112844b051aeaae85d43d4e302677f577477301da68bb48c"
   },
   {
     "path": "tools/africa75_sensitivity.py",
