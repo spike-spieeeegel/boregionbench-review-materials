@@ -7,6 +7,7 @@ This repository contains evaluation code, benchmark configurations, split manife
 From this extracted directory run:
 
 ```text
+python tools/prepare_inputs.py
 python tools/verify_exec07.py
 cd ANONYMOUS_REPRODUCIBILITY_DELIVERY
 python tools/portable_physical.py

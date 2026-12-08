@@ -110,6 +110,11 @@
     "sha256": "58eddad69ecd34fd9819072ecfa385a36327b1c5a5a3771382469e14ba542381"
   },
   {
+    "path": "ANONYMOUS_REPRODUCIBILITY_DELIVERY/inputs/purged_manifest.csv.gz",
+    "size": 1878666,
+    "sha256": "f2266a7f0a607bbae511586692073ae4b08e8d6dec6dc79cbee12a8721c28da0"
+  },
+  {
     "path": "ANONYMOUS_REPRODUCIBILITY_DELIVERY/parent_physical/physical_predictions/09D5C1AD3558C7855A71B1D6DCAD65DAC262BF7D2C1B8E671256356BBCC5B10A/predictions.npz",
     "size": 2768,
     "sha256": "25bc9a6d30f4f9f10b5feb45024a2c9d740819a84428c0d7fe516eade2e4c713"
@@ -4385,9 +4390,14 @@
     "sha256": "e5c2b418c3c9792e5a7785854c4f9ffe52b32abbce7f29c9a21c129b1b798744"
   },
   {
+    "path": "MANIFEST_ARCHIVES.json",
+    "size": 232,
+    "sha256": "b10e70fea4057c873e61305f813da7cc53aa75fbd197edf2a4abf8e73a5f6348"
+  },
+  {
     "path": "README.md",
-    "size": 2767,
-    "sha256": "b730b85e3a86b44a9197823598416faeb99c671cacbcc3b4c716420055fce01d"
+    "size": 2799,
+    "sha256": "836a661811f9908a177848a0fd3c22b49494cef7106ab80ba8a414cef84b9360"
   },
   {
     "path": "records/AFRICA75_RUN.json",
@@ -4968,6 +4978,11 @@
     "path": "tools/africa75_sensitivity.py",
     "size": 17583,
     "sha256": "fdf8d857262e4dbaeb8466ac2eb6f5c467903920df0eaf29b1f7e37a0ce62e6e"
+  },
+  {
+    "path": "tools/prepare_inputs.py",
+    "size": 725,
+    "sha256": "8fa07946063b09651cc996363b01f21b3b7274908e18ad71607e930f7d2529fd"
   },
   {
     "path": "tools/verify_exec07.py",
