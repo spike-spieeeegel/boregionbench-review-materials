@@ -1,0 +1,17 @@
+protocol,aggregation,method,seeds,mean_reduction_direct_percent,mean_reduction_own_percent,wins_direct,wins_own
+original,pooled,Formula-mean residual HGB,20,32.37625336448144,23.72633940225048,20,20
+original,pooled,Glaso residual HGB,20,33.62507330790935,30.119630536706552,20,20
+original,pooled,Standing residual HGB,20,33.36167216465539,3.01308854839911,20,17
+original,pooled,Vasquez-Beggs residual HGB,20,12.047041782461056,35.82757245298367,20,20
+original,region_equal,Formula-mean residual HGB,20,26.73230567832793,14.650233700799642,20,20
+original,region_equal,Glaso residual HGB,20,26.83181987533364,22.43875169627714,20,20
+original,region_equal,Standing residual HGB,20,28.757053183541764,10.196173435019784,20,20
+original,region_equal,Vasquez-Beggs residual HGB,20,12.60039277626191,34.4774046315049,20,20
+purged_exact_v1,pooled,Formula-mean residual HGB,20,32.14939351538399,23.064674694489568,20,20
+purged_exact_v1,pooled,Glaso residual HGB,20,33.208663757120604,29.30588993040081,20,20
+purged_exact_v1,pooled,Standing residual HGB,20,33.33694592247604,2.4587197633210875,20,18
+purged_exact_v1,pooled,Vasquez-Beggs residual HGB,20,12.026885303311161,35.47561788089571,20,20
+purged_exact_v1,region_equal,Formula-mean residual HGB,20,25.683337224750392,12.167364077770909,20,20
+purged_exact_v1,region_equal,Glaso residual HGB,20,25.379505035243078,19.75718612040529,20,20
+purged_exact_v1,region_equal,Standing residual HGB,20,27.868557928186284,7.765998894931391,20,20
+purged_exact_v1,region_equal,Vasquez-Beggs residual HGB,20,12.00060938129209,33.07238794642662,20,20

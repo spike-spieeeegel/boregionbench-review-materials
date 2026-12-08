@@ -1,0 +1,7 @@
+{
+  "record_scope": "Portable continuation entry marker",
+  "first_phase_successful_nonforest_fits": 14560,
+  "continued_forest_fits": 4160,
+  "constructor_errors_before_fitting": 160,
+  "registered_space_changed": false
+}

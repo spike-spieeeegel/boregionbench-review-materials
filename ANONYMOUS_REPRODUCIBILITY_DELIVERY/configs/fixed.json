@@ -1,0 +1,14 @@
+{
+  "source_path": "<PROJECT_ROOT>/04_fluid_property_identification/data/processed/mendeley_pvt_table_20260628/mendeley_pvt_standard.csv",
+  "split_seeds": [2026080700, 2026080701, 2026080702, 2026080703, 2026080704, 2026080705, 2026080706, 2026080707, 2026080708, 2026080709, 2026080710, 2026080711, 2026080712, 2026080713, 2026080714, 2026080715, 2026080716, 2026080717, 2026080718, 2026080719],
+  "model_seeds": [2026081700, 2026081701, 2026081702, 2026081703, 2026081704, 2026081705, 2026081706, 2026081707, 2026081708, 2026081709, 2026081710, 2026081711, 2026081712, 2026081713, 2026081714, 2026081715, 2026081716, 2026081717, 2026081718, 2026081719],
+  "nominal_levels": [0.80, 0.85, 0.90, 0.95],
+  "support_rule": [0.01, 0.99],
+  "calibration_fraction": 0.20,
+  "point_models": ["Direct HGB", "Standing residual HGB", "Glaso residual HGB", "Formula-mean residual HGB"],
+  "interval_methods": ["Local-support adaptive", "Global split conformal", "Normalized conformal", "Region-balanced conformal"],
+  "hgb": {"max_iter": 120, "learning_rate": 0.045, "max_leaf_nodes": 11, "l2_regularization": 0.12},
+  "knn_neighbors": 5,
+  "cqr_dry_run_regions": 2,
+  "cqr_dry_run_seeds": 2
+}

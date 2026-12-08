@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-07",
+  "api_ablation": {
+    "protocol": "purged_exact_v1",
+    "seeds": 20,
+    "regions": 8,
+    "models": [
+      "Direct HGB",
+      "Standing residual HGB",
+      "Vasquez-Beggs residual HGB",
+      "Glaso residual HGB",
+      "Formula-mean residual HGB"
+    ],
+    "changed": "drop derived API from learned predictor matrix only; keep empirical references and groups unchanged",
+    "max_new_fits": 800
+  },
+  "physical": {
+    "nominal": 0.9,
+    "tau": 20,
+    "rules": [
+      "legacy_cap",
+      "small_local_global_fallback"
+    ],
+    "fallback": "nonempty local required rank exceeds n -> same-task global normalized quantile before unchanged shrinkage; absent test group -> global",
+    "scenarios": [
+      {
+        "name": "default",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "api_lower",
+        "api": [
+          28,
+          38
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "api_upper",
+        "api": [
+          32,
+          42
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "temperature_lower",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          170,
+          230
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "temperature_upper",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          190,
+          250
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "minimum_10",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 10,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "minimum_30",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 30,
+        "ood_quantile": 0.01
+      },
+      {
+        "name": "support_005",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.005
+      },
+      {
+        "name": "support_05",
+        "api": [
+          30,
+          40
+        ],
+        "temperature": [
+          180,
+          240
+        ],
+        "min_n": 20,
+        "ood_quantile": 0.05
+      }
+    ]
+  },
+  "source_code_sha256": "F628ECD9FFF92C08F78966AA6F031ADE0F5ABF3A77DE4D908C1CA927861EFC28"
+}

@@ -1,0 +1,225 @@
+{
+  "models": [
+    "Direct HGB",
+    "Standing residual HGB",
+    "Vasquez-Beggs residual HGB",
+    "Glaso residual HGB",
+    "Formula-mean residual HGB",
+    "CatBoost",
+    "XGBoost",
+    "Random Forest",
+    "Extra Trees"
+  ],
+  "space": {
+    "HGB": [
+      {
+        "max_iter": 120,
+        "learning_rate": 0.045,
+        "max_leaf_nodes": 11,
+        "l2_regularization": 0.12
+      },
+      {
+        "max_iter": 240,
+        "learning_rate": 0.045,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.12
+      },
+      {
+        "max_iter": 240,
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1
+      },
+      {
+        "max_iter": 400,
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1
+      },
+      {
+        "max_iter": 240,
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0
+      },
+      {
+        "max_iter": 400,
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 31,
+        "l2_regularization": 3
+      }
+    ],
+    "CatBoost": [
+      {
+        "iterations": 120,
+        "depth": 4,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 3
+      },
+      {
+        "iterations": 240,
+        "depth": 6,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 3
+      },
+      {
+        "iterations": 400,
+        "depth": 4,
+        "learning_rate": 0.03,
+        "l2_leaf_reg": 10
+      },
+      {
+        "iterations": 400,
+        "depth": 8,
+        "learning_rate": 0.03,
+        "l2_leaf_reg": 3
+      },
+      {
+        "iterations": 240,
+        "depth": 6,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 1
+      },
+      {
+        "iterations": 400,
+        "depth": 8,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 10
+      }
+    ],
+    "XGBoost": [
+      {
+        "n_estimators": 120,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "reg_lambda": 1,
+        "min_child_weight": 1
+      },
+      {
+        "n_estimators": 240,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "reg_lambda": 1,
+        "min_child_weight": 1
+      },
+      {
+        "n_estimators": 240,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "reg_lambda": 3,
+        "min_child_weight": 3
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 7,
+        "learning_rate": 0.03,
+        "reg_lambda": 3,
+        "min_child_weight": 3
+      },
+      {
+        "n_estimators": 240,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "reg_lambda": 0,
+        "min_child_weight": 1
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 7,
+        "learning_rate": 0.1,
+        "reg_lambda": 10,
+        "min_child_weight": 3
+      }
+    ],
+    "Random Forest": [
+      {
+        "n_estimators": 120,
+        "min_samples_leaf": 2,
+        "max_features": 1.0,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 1,
+        "max_features": 1.0,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 4,
+        "max_features": 0.7,
+        "max_depth": 8
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 2,
+        "max_features": 0.7,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 1,
+        "max_features": 1.0,
+        "max_depth": 16
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 1,
+        "max_features": 0.7,
+        "max_depth": null
+      }
+    ],
+    "Extra Trees": [
+      {
+        "n_estimators": 120,
+        "min_samples_leaf": 2,
+        "max_features": 1.0,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 1,
+        "max_features": 1.0,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 4,
+        "max_features": 0.7,
+        "max_depth": 8
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 2,
+        "max_features": 0.7,
+        "max_depth": null
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 1,
+        "max_features": 1.0,
+        "max_depth": 16
+      },
+      {
+        "n_estimators": 400,
+        "min_samples_leaf": 1,
+        "max_features": 0.7,
+        "max_depth": null
+      }
+    ]
+  },
+  "candidates_per_model": 6,
+  "inner_folds": 2,
+  "outer_tasks": 160,
+  "selection": "MAE equally averaged over seven source validation regions, each observed once across two GroupKFold folds; no outer calibration or target selection",
+  "inner_purge": "retain validation; exclude exact predictors+Bo groups from inner training",
+  "ties": "lowest preregistered candidate index",
+  "max_logical_fits": 18720,
+  "driver_sha256": "2A296A093E0A179697A50D0A31F803E027AD70FE7D96B46655761AE8593FA0FA",
+  "helper_sha256": "CB400231EE35F280A2264E5CFC2B3301EAEE304D44406C91D4840636E60186CD",
+  "date": "2026-12-07",
+  "space_basis": "model capacity, shrinkage and regularization coverage, not EXEC03 target rankings",
+  "prediction_floor": 1.0,
+  "HGB_original_config_candidate": 0,
+  "physical_input_scope": "unchanged four recorded predictors plus derived API; source-specific measurement conventions remain under investigation"
+}

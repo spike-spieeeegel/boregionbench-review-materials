@@ -1,0 +1,36 @@
+{
+  "grading": {
+    "A": "Original measurement page linked to compilation row with specified exceptions",
+    "B": "Source-level definition or study metadata; row matching graded separately",
+    "C": "Record-level endpoint, convention or identity awaits named source material"
+  },
+  "AlMarhoun1988": {
+    "doi": "10.2118/13718-PA",
+    "scope": "Source abstract describes bubblepoint Bo and total surface gas density. Original table matching remains pending.",
+    "basis": "Prior source metadata and indexed abstract; source definition is distinct from row certification."
+  },
+  "Glaso1980": {
+    "doi": "10.2118/8016-PA",
+    "scope": "Indexed abstract describes saturation-pressure oilFVF, total surface gas gravity, producingGOR, stock-tank oil gravity and reservoirT.",
+    "access": "Current directCiNii endpoint yielded202/robot check; earlier search excerpt supports source-level definition only."
+  },
+  "DoklaOsman1992": {
+    "doi": "10.2118/20989-PA",
+    "scope": "Publisher abstract identifies UAE PVT equations for Pb/Bo from gas/oil densities, solutionGOR and reservoirT.",
+    "access": "Direct publisher request403; abstract/index evidence remains source-level."
+  },
+  "Matos2018": {
+    "url": "https://giruenf.org/wp-content/uploads/2020/12/2018-Monografia-Mauricio-Laurindo-de-Matos.pdf",
+    "page": "PDF97 / printed80",
+    "table": 19,
+    "type": "Bibliographic source inventory with sample count and field names",
+    "Gharbi_row": {
+      "year": 1999,
+      "n": 22,
+      "local": "N/A",
+      "fields": "Rs,gamma_g,API,T,Pb,Bob"
+    },
+    "other_rows": "Lists Omar/Todd93 and Glaso41; Dokla/Osman601 and Ostermann1983 8. These counts are specific to that inventory and differ from current51/24 selections.",
+    "measurement_rows_present": 0
+  }
+}

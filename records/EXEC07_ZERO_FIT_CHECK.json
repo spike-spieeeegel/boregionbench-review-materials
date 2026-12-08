@@ -1,0 +1,24 @@
+{
+  "data_changes": [
+    [
+      "Africa:75",
+      "gas_relative_density",
+      0.876,
+      0.676
+    ]
+  ],
+  "point_task_metric_max_error": 9.71445146547012e-17,
+  "interval_cases": 320,
+  "interval_metric_max_error": 6.661338147750939e-16,
+  "new_fits": 0,
+  "source_C3_records": 92,
+  "source_Africa_records": 339,
+  "C3_ambiguities": [
+    "Africa:298",
+    "Africa:324"
+  ],
+  "main_compilation_sha256": "A565D42ECC03F071AB67FB43CC97DB2A1654C7CF699AD7723C307A4E7C0FBF65",
+  "regional_scope": "first split 2026080700; model2026081700;8regions",
+  "physical_scope": "8default cells;4methods;.90;finiteglobalfallback;tau20",
+  "status": "PASS"
+}

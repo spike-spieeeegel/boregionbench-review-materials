@@ -1,0 +1,145 @@
+variant,region,method,rows,mae
+compilation,Africa,Direct HGB,339,0.07871375494114352
+source_value_variant,Africa,Direct HGB,339,0.07876623153181657
+compilation,Africa,Standing residual HGB,339,0.060063162296694714
+source_value_variant,Africa,Standing residual HGB,339,0.06009770181243053
+compilation,Africa,Vasquez-Beggs residual HGB,339,0.05713936638354643
+source_value_variant,Africa,Vasquez-Beggs residual HGB,339,0.05707715671010123
+compilation,Africa,Glaso residual HGB,339,0.055947337936751544
+source_value_variant,Africa,Glaso residual HGB,339,0.05594274951105111
+compilation,Africa,Formula-mean residual HGB,339,0.05444671356272688
+source_value_variant,Africa,Formula-mean residual HGB,339,0.0544236873017686
+compilation,Africa,Standing,339,0.0561948352881282
+source_value_variant,Africa,Standing,339,0.05628376535092603
+compilation,Africa,Vasquez-Beggs,339,0.08835042806832095
+source_value_variant,Africa,Vasquez-Beggs,339,0.0882734624446321
+compilation,Africa,Glaso,339,0.08877053602731952
+source_value_variant,Africa,Glaso,339,0.08886423992397144
+compilation,Africa,Formula-mean,339,0.07230396558997211
+source_value_variant,Africa,Formula-mean,339,0.07233918836855907
+compilation,Alaska,Direct HGB,24,0.01306834624081298
+source_value_variant,Alaska,Direct HGB,24,0.012429741227793917
+compilation,Alaska,Standing residual HGB,24,0.013893345620609768
+source_value_variant,Alaska,Standing residual HGB,24,0.014393164851764525
+compilation,Alaska,Vasquez-Beggs residual HGB,24,0.008065388035545526
+source_value_variant,Alaska,Vasquez-Beggs residual HGB,24,0.007898395657082289
+compilation,Alaska,Glaso residual HGB,24,0.012077944904067115
+source_value_variant,Alaska,Glaso residual HGB,24,0.010376086514701352
+compilation,Alaska,Formula-mean residual HGB,24,0.011178974837208172
+source_value_variant,Alaska,Formula-mean residual HGB,24,0.011525137600084001
+compilation,Alaska,Standing,24,0.014034901692588123
+source_value_variant,Alaska,Standing,24,0.014034901692588123
+compilation,Alaska,Vasquez-Beggs,24,0.01880718353815562
+source_value_variant,Alaska,Vasquez-Beggs,24,0.01880718353815562
+compilation,Alaska,Glaso,24,0.020634270846545667
+source_value_variant,Alaska,Glaso,24,0.020634270846545667
+compilation,Alaska,Formula-mean,24,0.011251370587138968
+source_value_variant,Alaska,Formula-mean,24,0.011251370587138968
+compilation,Malaysia,Direct HGB,93,0.06372143664434861
+source_value_variant,Malaysia,Direct HGB,93,0.06350338211059002
+compilation,Malaysia,Standing residual HGB,93,0.061936645937402564
+source_value_variant,Malaysia,Standing residual HGB,93,0.062019963998815576
+compilation,Malaysia,Vasquez-Beggs residual HGB,93,0.06436096422762905
+source_value_variant,Malaysia,Vasquez-Beggs residual HGB,93,0.06417011286985705
+compilation,Malaysia,Glaso residual HGB,93,0.0626588938877316
+source_value_variant,Malaysia,Glaso residual HGB,93,0.06186812601378771
+compilation,Malaysia,Formula-mean residual HGB,93,0.06329659177497883
+source_value_variant,Malaysia,Formula-mean residual HGB,93,0.06255711640013951
+compilation,Malaysia,Standing,93,0.03257907631566806
+source_value_variant,Malaysia,Standing,93,0.03257907631566806
+compilation,Malaysia,Vasquez-Beggs,93,0.03300973702430014
+source_value_variant,Malaysia,Vasquez-Beggs,93,0.03300973702430014
+compilation,Malaysia,Glaso,93,0.042294328840651034
+source_value_variant,Malaysia,Glaso,93,0.042294328840651034
+compilation,Malaysia,Formula-mean,93,0.02872110643911518
+source_value_variant,Malaysia,Formula-mean,93,0.02872110643911518
+compilation,Middle East (a),Direct HGB,160,0.03545728308408584
+source_value_variant,Middle East (a),Direct HGB,160,0.03545728308408584
+compilation,Middle East (a),Standing residual HGB,160,0.021492722027147658
+source_value_variant,Middle East (a),Standing residual HGB,160,0.021492722027147658
+compilation,Middle East (a),Vasquez-Beggs residual HGB,160,0.026063910011133357
+source_value_variant,Middle East (a),Vasquez-Beggs residual HGB,160,0.026063910011133357
+compilation,Middle East (a),Glaso residual HGB,160,0.02232048376760685
+source_value_variant,Middle East (a),Glaso residual HGB,160,0.02232048376760685
+compilation,Middle East (a),Formula-mean residual HGB,160,0.022053888805666638
+source_value_variant,Middle East (a),Formula-mean residual HGB,160,0.022053888805666638
+compilation,Middle East (a),Standing,160,0.03418485445303953
+source_value_variant,Middle East (a),Standing,160,0.03418485445303953
+compilation,Middle East (a),Vasquez-Beggs,160,0.021408267713215315
+source_value_variant,Middle East (a),Vasquez-Beggs,160,0.021408267713215315
+compilation,Middle East (a),Glaso,160,0.02571195797583088
+source_value_variant,Middle East (a),Glaso,160,0.02571195797583088
+compilation,Middle East (a),Formula-mean,160,0.020791186408200032
+source_value_variant,Middle East (a),Formula-mean,160,0.020791186408200032
+compilation,Middle East (b),Direct HGB,22,0.053190598780110614
+source_value_variant,Middle East (b),Direct HGB,22,0.05289395228524308
+compilation,Middle East (b),Standing residual HGB,22,0.044330864168382965
+source_value_variant,Middle East (b),Standing residual HGB,22,0.04361821352818844
+compilation,Middle East (b),Vasquez-Beggs residual HGB,22,0.043115551573983286
+source_value_variant,Middle East (b),Vasquez-Beggs residual HGB,22,0.04221379351236251
+compilation,Middle East (b),Glaso residual HGB,22,0.04396335133495583
+source_value_variant,Middle East (b),Glaso residual HGB,22,0.045407729028225235
+compilation,Middle East (b),Formula-mean residual HGB,22,0.04162711115570555
+source_value_variant,Middle East (b),Formula-mean residual HGB,22,0.04073294863625107
+compilation,Middle East (b),Standing,22,0.0761429917490169
+source_value_variant,Middle East (b),Standing,22,0.0761429917490169
+compilation,Middle East (b),Vasquez-Beggs,22,0.08664883342032259
+source_value_variant,Middle East (b),Vasquez-Beggs,22,0.08664883342032259
+compilation,Middle East (b),Glaso,22,0.08838135951177287
+source_value_variant,Middle East (b),Glaso,22,0.08838135951177287
+compilation,Middle East (b),Formula-mean,22,0.07327202633717904
+source_value_variant,Middle East (b),Formula-mean,22,0.07327202633717904
+compilation,North Sea,Direct HGB,41,0.09985632012697628
+source_value_variant,North Sea,Direct HGB,41,0.09886752884650726
+compilation,North Sea,Standing residual HGB,41,0.08022073876669075
+source_value_variant,North Sea,Standing residual HGB,41,0.07864844700115266
+compilation,North Sea,Vasquez-Beggs residual HGB,41,0.082961224843399
+source_value_variant,North Sea,Vasquez-Beggs residual HGB,41,0.08357418395591222
+compilation,North Sea,Glaso residual HGB,41,0.08772986138977187
+source_value_variant,North Sea,Glaso residual HGB,41,0.08775471285664234
+compilation,North Sea,Formula-mean residual HGB,41,0.08413081718937133
+source_value_variant,North Sea,Formula-mean residual HGB,41,0.08415801572828899
+compilation,North Sea,Standing,41,0.09383373033407726
+source_value_variant,North Sea,Standing,41,0.09383373033407726
+compilation,North Sea,Vasquez-Beggs,41,0.06140629893718683
+source_value_variant,North Sea,Vasquez-Beggs,41,0.06140629893718683
+compilation,North Sea,Glaso,41,0.05160772351806859
+source_value_variant,North Sea,Glaso,41,0.05160772351806859
+compilation,North Sea,Formula-mean,41,0.04294840144968742
+source_value_variant,North Sea,Formula-mean,41,0.04294840144968742
+compilation,Pakistan,Direct HGB,166,0.07777029018099475
+source_value_variant,Pakistan,Direct HGB,166,0.07777029018099475
+compilation,Pakistan,Standing residual HGB,166,0.027530881710444634
+source_value_variant,Pakistan,Standing residual HGB,166,0.027530881710444644
+compilation,Pakistan,Vasquez-Beggs residual HGB,166,0.08652039217532388
+source_value_variant,Pakistan,Vasquez-Beggs residual HGB,166,0.08652039217532388
+compilation,Pakistan,Glaso residual HGB,166,0.02431571042252447
+source_value_variant,Pakistan,Glaso residual HGB,166,0.02431571042252447
+compilation,Pakistan,Formula-mean residual HGB,166,0.03973259218156929
+source_value_variant,Pakistan,Formula-mean residual HGB,166,0.03973259218156929
+compilation,Pakistan,Standing,166,0.03032471888287639
+source_value_variant,Pakistan,Standing,166,0.03032471888287639
+compilation,Pakistan,Vasquez-Beggs,166,0.19818776840751756
+source_value_variant,Pakistan,Vasquez-Beggs,166,0.19818776840751756
+compilation,Pakistan,Glaso,166,0.05625206887251662
+source_value_variant,Pakistan,Glaso,166,0.05625206887251662
+compilation,Pakistan,Formula-mean,166,0.08602577085576166
+source_value_variant,Pakistan,Formula-mean,166,0.08602577085576166
+compilation,United Arab Emirates,Direct HGB,51,0.05208275218369186
+source_value_variant,United Arab Emirates,Direct HGB,51,0.05272820121358015
+compilation,United Arab Emirates,Standing residual HGB,51,0.046394386619358685
+source_value_variant,United Arab Emirates,Standing residual HGB,51,0.04563851362712987
+compilation,United Arab Emirates,Vasquez-Beggs residual HGB,51,0.049910047787801455
+source_value_variant,United Arab Emirates,Vasquez-Beggs residual HGB,51,0.049685860960741714
+compilation,United Arab Emirates,Glaso residual HGB,51,0.05087236501537604
+source_value_variant,United Arab Emirates,Glaso residual HGB,51,0.048190255006012324
+compilation,United Arab Emirates,Formula-mean residual HGB,51,0.0477003871150963
+source_value_variant,United Arab Emirates,Formula-mean residual HGB,51,0.04595077462290708
+compilation,United Arab Emirates,Standing,51,0.030724312798791734
+source_value_variant,United Arab Emirates,Standing,51,0.030724312798791734
+compilation,United Arab Emirates,Vasquez-Beggs,51,0.11108072143640736
+source_value_variant,United Arab Emirates,Vasquez-Beggs,51,0.11108072143640736
+compilation,United Arab Emirates,Glaso,51,0.0638948991565169
+source_value_variant,United Arab Emirates,Glaso,51,0.0638948991565169
+compilation,United Arab Emirates,Formula-mean,51,0.06289257787578191
+source_value_variant,United Arab Emirates,Formula-mean,51,0.06289257787578191

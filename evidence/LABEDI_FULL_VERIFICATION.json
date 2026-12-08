@@ -1,0 +1,41 @@
+{
+  "original_table_rows": 331,
+  "original_pages": [
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393
+  ],
+  "numeric_gas_rows": 247,
+  "printed_gas_dashes": 84,
+  "same_index_rows_visually_compared": 247,
+  "exact_five_field_matches": 245,
+  "direct_four_field_matches": 246,
+  "confirmed_differences": [
+    {
+      "row_id": "Africa:75",
+      "source_obs": 75,
+      "field": "separator_gas_sg_original",
+      "source_value": 0.676,
+      "workbook_value": 0.876,
+      "source_pdf_page": 383
+    }
+  ],
+  "api_glyph_ambiguity": [
+    60
+  ],
+  "gas_missing_rows_with_four_available_fields_matching": 0,
+  "workbook_africa_rows": 339,
+  "remaining_workbook_rows_requiring_source_link": 92,
+  "model_dataset_sha256": "a565d42ecc03f071ab67fb43cc97db2a1654c7cf699ad7723c307a4e7c0fbf65",
+  "method": "Windows native OCR generated candidates; all 13 original table pages were visually read. First 247 workbook candidates compared row-by-row; source-only tail transcribed from pages. P1/Ts/Pb read from originals for all 331 rows."
+}

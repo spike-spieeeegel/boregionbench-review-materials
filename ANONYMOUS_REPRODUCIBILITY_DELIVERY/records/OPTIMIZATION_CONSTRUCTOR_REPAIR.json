@@ -1,0 +1,8 @@
+{
+  "reason": "Duplicate max_depth passed by copied pilot constructor; exception before model fitting",
+  "space_changed": false,
+  "selection_rule_changed": false,
+  "unaffected_models": "Unchanged driver and helper identities, all prior caches explicitly checked",
+  "forest_models": "new adapter hash binds corrected constructor",
+  "adapter_sha256": "CA6D699888B7C76453C4AF5E89A1CA6BE12AFE22601609C045C693CD5FB16433"
+}

@@ -1,0 +1,89 @@
+{
+  "space": {
+    "HGB": [
+      {
+        "max_iter": 120,
+        "learning_rate": 0.045,
+        "max_leaf_nodes": 11,
+        "l2_regularization": 0.12
+      },
+      {
+        "max_iter": 240,
+        "learning_rate": 0.045,
+        "max_leaf_nodes": 15,
+        "l2_regularization": 0.12
+      }
+    ],
+    "CatBoost": [
+      {
+        "iterations": 120,
+        "depth": 4,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 3
+      },
+      {
+        "iterations": 240,
+        "depth": 6,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 3
+      }
+    ],
+    "XGBoost": [
+      {
+        "n_estimators": 120,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "reg_lambda": 1
+      },
+      {
+        "n_estimators": 240,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "reg_lambda": 1
+      }
+    ],
+    "Random Forest": [
+      {
+        "n_estimators": 120,
+        "min_samples_leaf": 2,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 1,
+        "max_features": 1.0
+      }
+    ],
+    "Extra Trees": [
+      {
+        "n_estimators": 120,
+        "min_samples_leaf": 2,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 240,
+        "min_samples_leaf": 1,
+        "max_features": 1.0
+      }
+    ]
+  },
+  "models": [
+    "Direct HGB",
+    "Standing residual HGB",
+    "Vasquez-Beggs residual HGB",
+    "Glaso residual HGB",
+    "Formula-mean residual HGB",
+    "CatBoost",
+    "XGBoost",
+    "Random Forest",
+    "Extra Trees"
+  ],
+  "candidates_per_model": 2,
+  "inner_folds": 2,
+  "outer_regions": 8,
+  "outer_split": 2026080700,
+  "max_logical_fits": 360,
+  "objective": "region_equal_validation_MAE",
+  "preregistered_text_sha256": "DEB8D5C686B2410AF19D8FB6DDEE3F8C149FB4DD4E2D551818FEAA42D4CBB3FA",
+  "code_sha256": "CB400231EE35F280A2264E5CFC2B3301EAEE304D44406C91D4840636E60186CD"
+}

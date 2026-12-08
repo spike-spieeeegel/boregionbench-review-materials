@@ -1,0 +1,53 @@
+scope,protocol,method,role,prediction_events,at_or_below_one,minimum,task_count
+api_four_input,api_four_input,Direct HGB,calibration,25114,0,1.05188557399531,160
+api_four_input,api_four_input,Direct HGB,test,17920,0,1.0552682167891845,160
+api_four_input,api_four_input,Formula-mean residual HGB,calibration,25114,0,1.0223584851236498,160
+api_four_input,api_four_input,Formula-mean residual HGB,test,17920,0,1.0159963170807662,160
+api_four_input,api_four_input,Glaso residual HGB,calibration,25114,0,1.0298819806693913,160
+api_four_input,api_four_input,Glaso residual HGB,test,17920,0,1.0293794520961155,160
+api_four_input,api_four_input,Standing residual HGB,calibration,25114,0,1.0206922321406895,160
+api_four_input,api_four_input,Standing residual HGB,test,17920,0,1.0126051296590928,160
+api_four_input,api_four_input,Vasquez-Beggs residual HGB,calibration,25114,0,1.0254152776260494,160
+api_four_input,api_four_input,Vasquez-Beggs residual HGB,test,17920,0,1.0323787966400357,160
+fixed_point,original,Direct HGB,calibration,25140,0,1.053071699672674,160
+fixed_point,original,Direct HGB,test,17920,0,1.0552682167891845,160
+fixed_point,original,Formula-mean residual HGB,calibration,25140,0,1.023270772803175,160
+fixed_point,original,Formula-mean residual HGB,test,17920,0,1.0169695851374414,160
+fixed_point,original,Glaso residual HGB,calibration,25140,0,1.0298776400733711,160
+fixed_point,original,Glaso residual HGB,test,17920,0,1.0300078638393069,160
+fixed_point,original,Standing residual HGB,calibration,25140,0,1.0208004087832996,160
+fixed_point,original,Standing residual HGB,test,17920,0,1.0153136396475966,160
+fixed_point,original,Vasquez-Beggs residual HGB,calibration,25140,0,1.0255581607660063,160
+fixed_point,original,Vasquez-Beggs residual HGB,test,17920,0,1.0321702984410406,160
+fixed_point,purged_exact_v1,Direct HGB,calibration,25114,0,1.0525327882453615,160
+fixed_point,purged_exact_v1,Direct HGB,test,17920,0,1.0552682167891845,160
+fixed_point,purged_exact_v1,Formula-mean residual HGB,calibration,25114,0,1.022617529087269,160
+fixed_point,purged_exact_v1,Formula-mean residual HGB,test,17920,0,1.0174299029341007,160
+fixed_point,purged_exact_v1,Glaso residual HGB,calibration,25114,0,1.0298776400733711,160
+fixed_point,purged_exact_v1,Glaso residual HGB,test,17920,0,1.0310175359591005,160
+fixed_point,purged_exact_v1,Standing residual HGB,calibration,25114,0,1.0210820310728816,160
+fixed_point,purged_exact_v1,Standing residual HGB,test,17920,0,1.0146132214698385,160
+fixed_point,purged_exact_v1,Vasquez-Beggs residual HGB,calibration,25114,0,1.026519963735955,160
+fixed_point,purged_exact_v1,Vasquez-Beggs residual HGB,test,17920,0,1.032118939058922,160
+optimized_final,purged_exact_v1,CatBoost,calibration,25114,0,1.0335094002620115,160
+optimized_final,purged_exact_v1,CatBoost,test,17920,0,1.041382384524975,160
+optimized_final,purged_exact_v1,Direct HGB,calibration,25114,0,1.0361838527173732,160
+optimized_final,purged_exact_v1,Direct HGB,test,17920,0,1.0556740044901163,160
+optimized_final,purged_exact_v1,Extra Trees,calibration,25114,0,1.043139999999996,160
+optimized_final,purged_exact_v1,Extra Trees,test,17920,0,1.052608333333328,160
+optimized_final,purged_exact_v1,Formula-mean residual HGB,calibration,25114,0,1.022752629499832,160
+optimized_final,purged_exact_v1,Formula-mean residual HGB,test,17920,0,1.017530316487526,160
+optimized_final,purged_exact_v1,Glaso residual HGB,calibration,25114,0,1.0300158946658564,160
+optimized_final,purged_exact_v1,Glaso residual HGB,test,17920,0,1.032454574083269,160
+optimized_final,purged_exact_v1,Random Forest,calibration,25114,0,1.045089999999997,160
+optimized_final,purged_exact_v1,Random Forest,test,17920,0,1.0437666666666625,160
+optimized_final,purged_exact_v1,Standing residual HGB,calibration,25114,0,1.0202693250112012,160
+optimized_final,purged_exact_v1,Standing residual HGB,test,17920,0,1.0102172900102067,160
+optimized_final,purged_exact_v1,Vasquez-Beggs residual HGB,calibration,25114,0,1.0219601789413961,160
+optimized_final,purged_exact_v1,Vasquez-Beggs residual HGB,test,17920,0,1.0268210240467999,160
+optimized_final,purged_exact_v1,XGBoost,calibration,25114,0,1.0371111631393433,160
+optimized_final,purged_exact_v1,XGBoost,test,17920,0,1.0331238508224487,160
+physical_original,physical_original,original eight-input physical Standing residual HGB,calibration,5805,0,1.0360925004368668,37
+physical_original,physical_original,original eight-input physical Standing residual HGB,test,4411,0,1.021770848940958,37
+physical_purged,physical_purged_exact_v1,original eight-input physical Standing residual HGB,calibration,5805,0,1.0384997122983164,37
+physical_purged,physical_purged_exact_v1,original eight-input physical Standing residual HGB,test,4411,0,1.0204400966694596,37

@@ -1,0 +1,721 @@
+protocol,split_seed,method,aggregation,mae
+original,2026080700,Direct HGB,pooled,0.06614973322829369
+original,2026080700,Direct HGB,region_equal,0.058125269536577935
+original,2026080700,Formula-mean,pooled,0.057633257171671906
+original,2026080700,Formula-mean,region_equal,0.04977580069285455
+original,2026080700,Formula-mean residual HGB,pooled,0.04627620699059508
+original,2026080700,Formula-mean residual HGB,region_equal,0.04448736336220769
+original,2026080700,Glaso,pooled,0.06171039055269178
+original,2026080700,Glaso,region_equal,0.05469339309365275
+original,2026080700,Glaso residual HGB,pooled,0.04388358508585177
+original,2026080700,Glaso residual HGB,region_equal,0.04290672283103722
+original,2026080700,Standing,pooled,0.04465344828416566
+original,2026080700,Standing,region_equal,0.046002427689273276
+original,2026080700,Standing residual HGB,pooled,0.04494166425021074
+original,2026080700,Standing residual HGB,region_equal,0.042681867637778204
+original,2026080700,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080700,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080700,Vasquez-Beggs residual HGB,pooled,0.05580311086651622
+original,2026080700,Vasquez-Beggs residual HGB,region_equal,0.050554610324563876
+original,2026080701,Direct HGB,pooled,0.06567947092802137
+original,2026080701,Direct HGB,region_equal,0.0580659438014244
+original,2026080701,Formula-mean,pooled,0.057633257171671906
+original,2026080701,Formula-mean,region_equal,0.04977580069285455
+original,2026080701,Formula-mean residual HGB,pooled,0.04361742899014857
+original,2026080701,Formula-mean residual HGB,region_equal,0.041951392958620194
+original,2026080701,Glaso,pooled,0.06171039055269178
+original,2026080701,Glaso,region_equal,0.05469339309365275
+original,2026080701,Glaso residual HGB,pooled,0.0427838384765477
+original,2026080701,Glaso residual HGB,region_equal,0.04196786200467604
+original,2026080701,Standing,pooled,0.04465344828416566
+original,2026080701,Standing,region_equal,0.046002427689273276
+original,2026080701,Standing residual HGB,pooled,0.042498499004186965
+original,2026080701,Standing residual HGB,region_equal,0.040182616324885345
+original,2026080701,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080701,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080701,Vasquez-Beggs residual HGB,pooled,0.05540769115912008
+original,2026080701,Vasquez-Beggs residual HGB,region_equal,0.048571372208793206
+original,2026080702,Direct HGB,pooled,0.06747822567742856
+original,2026080702,Direct HGB,region_equal,0.059913431634849
+original,2026080702,Formula-mean,pooled,0.057633257171671906
+original,2026080702,Formula-mean,region_equal,0.04977580069285455
+original,2026080702,Formula-mean residual HGB,pooled,0.042763564711672766
+original,2026080702,Formula-mean residual HGB,region_equal,0.04074701423037963
+original,2026080702,Glaso,pooled,0.06171039055269178
+original,2026080702,Glaso,region_equal,0.05469339309365275
+original,2026080702,Glaso residual HGB,pooled,0.041788664498027574
+original,2026080702,Glaso residual HGB,region_equal,0.041486880529956124
+original,2026080702,Standing,pooled,0.04465344828416566
+original,2026080702,Standing,region_equal,0.046002427689273276
+original,2026080702,Standing residual HGB,pooled,0.04395897437662327
+original,2026080702,Standing residual HGB,region_equal,0.04237304944739996
+original,2026080702,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080702,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080702,Vasquez-Beggs residual HGB,pooled,0.05609455637906478
+original,2026080702,Vasquez-Beggs residual HGB,region_equal,0.04942416974906916
+original,2026080703,Direct HGB,pooled,0.0653388721944015
+original,2026080703,Direct HGB,region_equal,0.05841543961986993
+original,2026080703,Formula-mean,pooled,0.057633257171671906
+original,2026080703,Formula-mean,region_equal,0.04977580069285455
+original,2026080703,Formula-mean residual HGB,pooled,0.045323087377701805
+original,2026080703,Formula-mean residual HGB,region_equal,0.044084283960054815
+original,2026080703,Glaso,pooled,0.06171039055269178
+original,2026080703,Glaso,region_equal,0.05469339309365275
+original,2026080703,Glaso residual HGB,pooled,0.043102323848253334
+original,2026080703,Glaso residual HGB,region_equal,0.04264532242656052
+original,2026080703,Standing,pooled,0.04465344828416566
+original,2026080703,Standing,region_equal,0.046002427689273276
+original,2026080703,Standing residual HGB,pooled,0.042993748582001556
+original,2026080703,Standing residual HGB,region_equal,0.04172917087483074
+original,2026080703,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080703,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080703,Vasquez-Beggs residual HGB,pooled,0.05850511040182966
+original,2026080703,Vasquez-Beggs residual HGB,region_equal,0.05193439728248724
+original,2026080704,Direct HGB,pooled,0.06632334362692441
+original,2026080704,Direct HGB,region_equal,0.05670189163293855
+original,2026080704,Formula-mean,pooled,0.057633257171671906
+original,2026080704,Formula-mean,region_equal,0.04977580069285455
+original,2026080704,Formula-mean residual HGB,pooled,0.04469829578834377
+original,2026080704,Formula-mean residual HGB,region_equal,0.04178200067772178
+original,2026080704,Glaso,pooled,0.06171039055269178
+original,2026080704,Glaso,region_equal,0.05469339309365275
+original,2026080704,Glaso residual HGB,pooled,0.04237306472390051
+original,2026080704,Glaso residual HGB,region_equal,0.04100233059098263
+original,2026080704,Standing,pooled,0.04465344828416566
+original,2026080704,Standing,region_equal,0.046002427689273276
+original,2026080704,Standing residual HGB,pooled,0.041957847684935816
+original,2026080704,Standing residual HGB,region_equal,0.040231915625942236
+original,2026080704,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080704,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080704,Vasquez-Beggs residual HGB,pooled,0.05912213899058015
+original,2026080704,Vasquez-Beggs residual HGB,region_equal,0.049530213650081506
+original,2026080705,Direct HGB,pooled,0.06803770907942425
+original,2026080705,Direct HGB,region_equal,0.06041607358230616
+original,2026080705,Formula-mean,pooled,0.057633257171671906
+original,2026080705,Formula-mean,region_equal,0.04977580069285455
+original,2026080705,Formula-mean residual HGB,pooled,0.04317188845436304
+original,2026080705,Formula-mean residual HGB,region_equal,0.04224467691822116
+original,2026080705,Glaso,pooled,0.06171039055269178
+original,2026080705,Glaso,region_equal,0.05469339309365275
+original,2026080705,Glaso residual HGB,pooled,0.042911212481594206
+original,2026080705,Glaso residual HGB,region_equal,0.04278298282252741
+original,2026080705,Standing,pooled,0.04465344828416566
+original,2026080705,Standing,region_equal,0.046002427689273276
+original,2026080705,Standing residual HGB,pooled,0.04201947777798008
+original,2026080705,Standing residual HGB,region_equal,0.04054986942265638
+original,2026080705,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080705,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080705,Vasquez-Beggs residual HGB,pooled,0.05992922425877386
+original,2026080705,Vasquez-Beggs residual HGB,region_equal,0.05270893488299058
+original,2026080706,Direct HGB,pooled,0.0667338548342632
+original,2026080706,Direct HGB,region_equal,0.059964708459030444
+original,2026080706,Formula-mean,pooled,0.057633257171671906
+original,2026080706,Formula-mean,region_equal,0.04977580069285455
+original,2026080706,Formula-mean residual HGB,pooled,0.044101568406825206
+original,2026080706,Formula-mean residual HGB,region_equal,0.042354572360228535
+original,2026080706,Glaso,pooled,0.06171039055269178
+original,2026080706,Glaso,region_equal,0.05469339309365275
+original,2026080706,Glaso residual HGB,pooled,0.04212502262522598
+original,2026080706,Glaso residual HGB,region_equal,0.04165724534345491
+original,2026080706,Standing,pooled,0.04465344828416566
+original,2026080706,Standing,region_equal,0.046002427689273276
+original,2026080706,Standing residual HGB,pooled,0.04333131542934267
+original,2026080706,Standing residual HGB,region_equal,0.04142749938332477
+original,2026080706,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080706,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080706,Vasquez-Beggs residual HGB,pooled,0.06037147814128217
+original,2026080706,Vasquez-Beggs residual HGB,region_equal,0.05199700534223825
+original,2026080707,Direct HGB,pooled,0.06680523228235831
+original,2026080707,Direct HGB,region_equal,0.05898072991907647
+original,2026080707,Formula-mean,pooled,0.057633257171671906
+original,2026080707,Formula-mean,region_equal,0.04977580069285455
+original,2026080707,Formula-mean residual HGB,pooled,0.04368912394724458
+original,2026080707,Formula-mean residual HGB,region_equal,0.042189094130821496
+original,2026080707,Glaso,pooled,0.06171039055269178
+original,2026080707,Glaso,region_equal,0.05469339309365275
+original,2026080707,Glaso residual HGB,pooled,0.04103068311953057
+original,2026080707,Glaso residual HGB,region_equal,0.04080905239394467
+original,2026080707,Standing,pooled,0.04465344828416566
+original,2026080707,Standing,region_equal,0.046002427689273276
+original,2026080707,Standing residual HGB,pooled,0.04189156291491942
+original,2026080707,Standing residual HGB,region_equal,0.04038582725321281
+original,2026080707,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080707,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080707,Vasquez-Beggs residual HGB,pooled,0.059567127614272075
+original,2026080707,Vasquez-Beggs residual HGB,region_equal,0.051440608963461094
+original,2026080708,Direct HGB,pooled,0.06216323763651515
+original,2026080708,Direct HGB,region_equal,0.05764075576424535
+original,2026080708,Formula-mean,pooled,0.057633257171671906
+original,2026080708,Formula-mean,region_equal,0.04977580069285455
+original,2026080708,Formula-mean residual HGB,pooled,0.04379357297220533
+original,2026080708,Formula-mean residual HGB,region_equal,0.04141687357917848
+original,2026080708,Glaso,pooled,0.06171039055269178
+original,2026080708,Glaso,region_equal,0.05469339309365275
+original,2026080708,Glaso residual HGB,pooled,0.043101108411768466
+original,2026080708,Glaso residual HGB,region_equal,0.0410361741346949
+original,2026080708,Standing,pooled,0.04465344828416566
+original,2026080708,Standing,region_equal,0.046002427689273276
+original,2026080708,Standing residual HGB,pooled,0.043876009565894096
+original,2026080708,Standing residual HGB,region_equal,0.040837217166038615
+original,2026080708,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080708,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080708,Vasquez-Beggs residual HGB,pooled,0.055958767663217245
+original,2026080708,Vasquez-Beggs residual HGB,region_equal,0.04991243995390647
+original,2026080709,Direct HGB,pooled,0.0644360773204311
+original,2026080709,Direct HGB,region_equal,0.057937115811303466
+original,2026080709,Formula-mean,pooled,0.057633257171671906
+original,2026080709,Formula-mean,region_equal,0.04977580069285455
+original,2026080709,Formula-mean residual HGB,pooled,0.04322805028329309
+original,2026080709,Formula-mean residual HGB,region_equal,0.04210958879669606
+original,2026080709,Glaso,pooled,0.06171039055269178
+original,2026080709,Glaso,region_equal,0.05469339309365275
+original,2026080709,Glaso residual HGB,pooled,0.04210176218073626
+original,2026080709,Glaso residual HGB,region_equal,0.04171006992937856
+original,2026080709,Standing,pooled,0.04465344828416566
+original,2026080709,Standing,region_equal,0.046002427689273276
+original,2026080709,Standing residual HGB,pooled,0.043359908208681006
+original,2026080709,Standing residual HGB,region_equal,0.04103924759448802
+original,2026080709,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080709,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080709,Vasquez-Beggs residual HGB,pooled,0.056614350878715566
+original,2026080709,Vasquez-Beggs residual HGB,region_equal,0.05068688167428663
+original,2026080710,Direct HGB,pooled,0.06519464268607308
+original,2026080710,Direct HGB,region_equal,0.05764370504093856
+original,2026080710,Formula-mean,pooled,0.057633257171671906
+original,2026080710,Formula-mean,region_equal,0.04977580069285455
+original,2026080710,Formula-mean residual HGB,pooled,0.044563203727862676
+original,2026080710,Formula-mean residual HGB,region_equal,0.04268745570529974
+original,2026080710,Glaso,pooled,0.06171039055269178
+original,2026080710,Glaso,region_equal,0.05469339309365275
+original,2026080710,Glaso residual HGB,pooled,0.04246067466666238
+original,2026080710,Glaso residual HGB,region_equal,0.04160665033470266
+original,2026080710,Standing,pooled,0.04465344828416566
+original,2026080710,Standing,region_equal,0.046002427689273276
+original,2026080710,Standing residual HGB,pooled,0.04327719762128873
+original,2026080710,Standing residual HGB,region_equal,0.041426990651629
+original,2026080710,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080710,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080710,Vasquez-Beggs residual HGB,pooled,0.05639473983764099
+original,2026080710,Vasquez-Beggs residual HGB,region_equal,0.050404429384829565
+original,2026080711,Direct HGB,pooled,0.06413510995593226
+original,2026080711,Direct HGB,region_equal,0.05602560413889885
+original,2026080711,Formula-mean,pooled,0.057633257171671906
+original,2026080711,Formula-mean,region_equal,0.04977580069285455
+original,2026080711,Formula-mean residual HGB,pooled,0.043400018308998915
+original,2026080711,Formula-mean residual HGB,region_equal,0.042184273721524466
+original,2026080711,Glaso,pooled,0.06171039055269178
+original,2026080711,Glaso,region_equal,0.05469339309365275
+original,2026080711,Glaso residual HGB,pooled,0.04192570574322504
+original,2026080711,Glaso residual HGB,region_equal,0.04141915595844328
+original,2026080711,Standing,pooled,0.04465344828416566
+original,2026080711,Standing,region_equal,0.046002427689273276
+original,2026080711,Standing residual HGB,pooled,0.04277628029931798
+original,2026080711,Standing residual HGB,region_equal,0.04020393181450932
+original,2026080711,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080711,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080711,Vasquez-Beggs residual HGB,pooled,0.05785704504820538
+original,2026080711,Vasquez-Beggs residual HGB,region_equal,0.050514340905702663
+original,2026080712,Direct HGB,pooled,0.06299838192788344
+original,2026080712,Direct HGB,region_equal,0.0575751821617391
+original,2026080712,Formula-mean,pooled,0.057633257171671906
+original,2026080712,Formula-mean,region_equal,0.04977580069285455
+original,2026080712,Formula-mean residual HGB,pooled,0.043521796914225995
+original,2026080712,Formula-mean residual HGB,region_equal,0.04262423254364604
+original,2026080712,Glaso,pooled,0.06171039055269178
+original,2026080712,Glaso,region_equal,0.05469339309365275
+original,2026080712,Glaso residual HGB,pooled,0.045153998915160067
+original,2026080712,Glaso residual HGB,region_equal,0.04434131491291709
+original,2026080712,Standing,pooled,0.04465344828416566
+original,2026080712,Standing,region_equal,0.046002427689273276
+original,2026080712,Standing residual HGB,pooled,0.04490831117338854
+original,2026080712,Standing residual HGB,region_equal,0.04170046824593155
+original,2026080712,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080712,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080712,Vasquez-Beggs residual HGB,pooled,0.05348025790462103
+original,2026080712,Vasquez-Beggs residual HGB,region_equal,0.04893342113155288
+original,2026080713,Direct HGB,pooled,0.06047807070309848
+original,2026080713,Direct HGB,region_equal,0.05458567623209277
+original,2026080713,Formula-mean,pooled,0.057633257171671906
+original,2026080713,Formula-mean,region_equal,0.04977580069285455
+original,2026080713,Formula-mean residual HGB,pooled,0.0426635829110284
+original,2026080713,Formula-mean residual HGB,region_equal,0.040063816815434
+original,2026080713,Glaso,pooled,0.06171039055269178
+original,2026080713,Glaso,region_equal,0.05469339309365275
+original,2026080713,Glaso residual HGB,pooled,0.044067688868257585
+original,2026080713,Glaso residual HGB,region_equal,0.04144565479489701
+original,2026080713,Standing,pooled,0.04465344828416566
+original,2026080713,Standing,region_equal,0.046002427689273276
+original,2026080713,Standing residual HGB,pooled,0.04279494904596829
+original,2026080713,Standing residual HGB,region_equal,0.04026494843659093
+original,2026080713,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080713,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080713,Vasquez-Beggs residual HGB,pooled,0.053559600380853466
+original,2026080713,Vasquez-Beggs residual HGB,region_equal,0.04850196017740024
+original,2026080714,Direct HGB,pooled,0.0652370733802181
+original,2026080714,Direct HGB,region_equal,0.05890559828210048
+original,2026080714,Formula-mean,pooled,0.057633257171671906
+original,2026080714,Formula-mean,region_equal,0.04977580069285455
+original,2026080714,Formula-mean residual HGB,pooled,0.04461265731850258
+original,2026080714,Formula-mean residual HGB,region_equal,0.04356379693249898
+original,2026080714,Glaso,pooled,0.06171039055269178
+original,2026080714,Glaso,region_equal,0.05469339309365275
+original,2026080714,Glaso residual HGB,pooled,0.044071507975349325
+original,2026080714,Glaso residual HGB,region_equal,0.04310372700459485
+original,2026080714,Standing,pooled,0.04465344828416566
+original,2026080714,Standing,region_equal,0.046002427689273276
+original,2026080714,Standing residual HGB,pooled,0.04334989026858671
+original,2026080714,Standing residual HGB,region_equal,0.04086442098272177
+original,2026080714,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080714,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080714,Vasquez-Beggs residual HGB,pooled,0.05940846194219369
+original,2026080714,Vasquez-Beggs residual HGB,region_equal,0.05226000557987389
+original,2026080715,Direct HGB,pooled,0.06300180210836663
+original,2026080715,Direct HGB,region_equal,0.05560244665661891
+original,2026080715,Formula-mean,pooled,0.057633257171671906
+original,2026080715,Formula-mean,region_equal,0.04977580069285455
+original,2026080715,Formula-mean residual HGB,pooled,0.04409295155504508
+original,2026080715,Formula-mean residual HGB,region_equal,0.04247962998508624
+original,2026080715,Glaso,pooled,0.06171039055269178
+original,2026080715,Glaso,region_equal,0.05469339309365275
+original,2026080715,Glaso residual HGB,pooled,0.04388820971919397
+original,2026080715,Glaso residual HGB,region_equal,0.04252475630916851
+original,2026080715,Standing,pooled,0.04465344828416566
+original,2026080715,Standing,region_equal,0.046002427689273276
+original,2026080715,Standing residual HGB,pooled,0.04225796468627542
+original,2026080715,Standing residual HGB,region_equal,0.0402547087495799
+original,2026080715,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080715,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080715,Vasquez-Beggs residual HGB,pooled,0.05586837672385221
+original,2026080715,Vasquez-Beggs residual HGB,region_equal,0.05015447258331225
+original,2026080716,Direct HGB,pooled,0.0638988001373387
+original,2026080716,Direct HGB,region_equal,0.0578229231762526
+original,2026080716,Formula-mean,pooled,0.057633257171671906
+original,2026080716,Formula-mean,region_equal,0.04977580069285455
+original,2026080716,Formula-mean residual HGB,pooled,0.04400421278524189
+original,2026080716,Formula-mean residual HGB,region_equal,0.0433745508056991
+original,2026080716,Glaso,pooled,0.06171039055269178
+original,2026080716,Glaso,region_equal,0.05469339309365275
+original,2026080716,Glaso residual HGB,pooled,0.04453773871681478
+original,2026080716,Glaso residual HGB,region_equal,0.04463867175297744
+original,2026080716,Standing,pooled,0.04465344828416566
+original,2026080716,Standing,region_equal,0.046002427689273276
+original,2026080716,Standing residual HGB,pooled,0.04395149867567218
+original,2026080716,Standing residual HGB,region_equal,0.043326785950668245
+original,2026080716,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080716,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080716,Vasquez-Beggs residual HGB,pooled,0.054640812471778
+original,2026080716,Vasquez-Beggs residual HGB,region_equal,0.05034293473946408
+original,2026080717,Direct HGB,pooled,0.06535599660770364
+original,2026080717,Direct HGB,region_equal,0.05807258243494933
+original,2026080717,Formula-mean,pooled,0.057633257171671906
+original,2026080717,Formula-mean,region_equal,0.04977580069285455
+original,2026080717,Formula-mean residual HGB,pooled,0.04289866616327885
+original,2026080717,Formula-mean residual HGB,region_equal,0.04312585465599422
+original,2026080717,Glaso,pooled,0.06171039055269178
+original,2026080717,Glaso,region_equal,0.05469339309365275
+original,2026080717,Glaso residual HGB,pooled,0.044038867404659614
+original,2026080717,Glaso residual HGB,region_equal,0.0449316261720112
+original,2026080717,Standing,pooled,0.04465344828416566
+original,2026080717,Standing,region_equal,0.046002427689273276
+original,2026080717,Standing residual HGB,pooled,0.04393794514396564
+original,2026080717,Standing residual HGB,region_equal,0.04164947776994346
+original,2026080717,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080717,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080717,Vasquez-Beggs residual HGB,pooled,0.05995649338630514
+original,2026080717,Vasquez-Beggs residual HGB,region_equal,0.052421884386959224
+original,2026080718,Direct HGB,pooled,0.06753086439796945
+original,2026080718,Direct HGB,region_equal,0.05984877933624094
+original,2026080718,Formula-mean,pooled,0.057633257171671906
+original,2026080718,Formula-mean,region_equal,0.04977580069285455
+original,2026080718,Formula-mean residual HGB,pooled,0.044107233889548195
+original,2026080718,Formula-mean residual HGB,region_equal,0.04220067714086943
+original,2026080718,Glaso,pooled,0.06171039055269178
+original,2026080718,Glaso,region_equal,0.05469339309365275
+original,2026080718,Glaso residual HGB,pooled,0.041772856859393845
+original,2026080718,Glaso residual HGB,region_equal,0.04126569103080015
+original,2026080718,Standing,pooled,0.04465344828416566
+original,2026080718,Standing,region_equal,0.046002427689273276
+original,2026080718,Standing residual HGB,pooled,0.0431883914412153
+original,2026080718,Standing residual HGB,region_equal,0.04185348078488704
+original,2026080718,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080718,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080718,Vasquez-Beggs residual HGB,pooled,0.060738138848627055
+original,2026080718,Vasquez-Beggs residual HGB,region_equal,0.05247107190969047
+original,2026080719,Direct HGB,pooled,0.0641013745327612
+original,2026080719,Direct HGB,region_equal,0.05799597999124237
+original,2026080719,Formula-mean,pooled,0.057633257171671906
+original,2026080719,Formula-mean,region_equal,0.04977580069285455
+original,2026080719,Formula-mean residual HGB,pooled,0.04465278783485749
+original,2026080719,Formula-mean residual HGB,region_equal,0.04399944201796008
+original,2026080719,Glaso,pooled,0.06171039055269178
+original,2026080719,Glaso,region_equal,0.05469339309365275
+original,2026080719,Glaso residual HGB,pooled,0.04535046398909402
+original,2026080719,Glaso residual HGB,region_equal,0.04513567718425926
+original,2026080719,Standing,pooled,0.04465344828416566
+original,2026080719,Standing,region_equal,0.046002427689273276
+original,2026080719,Standing residual HGB,pooled,0.04488857079854853
+original,2026080719,Standing residual HGB,region_equal,0.04325531343808988
+original,2026080719,Vasquez-Beggs,pooled,0.0891580522745841
+original,2026080719,Vasquez-Beggs,region_equal,0.0773624048181783
+original,2026080719,Vasquez-Beggs residual HGB,pooled,0.055020247067319734
+original,2026080719,Vasquez-Beggs residual HGB,region_equal,0.05103195469637916
+purged_exact_v1,2026080700,Direct HGB,pooled,0.066325059113825
+purged_exact_v1,2026080700,Direct HGB,region_equal,0.05923259777277056
+purged_exact_v1,2026080700,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080700,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080700,Formula-mean residual HGB,pooled,0.046355386755621945
+purged_exact_v1,2026080700,Formula-mean residual HGB,region_equal,0.045520884577790376
+purged_exact_v1,2026080700,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080700,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080700,Glaso residual HGB,pooled,0.04447498813047481
+purged_exact_v1,2026080700,Glaso residual HGB,region_equal,0.044985743582348164
+purged_exact_v1,2026080700,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080700,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080700,Standing residual HGB,pooled,0.04586424697841078
+purged_exact_v1,2026080700,Standing residual HGB,region_equal,0.044482843393341465
+purged_exact_v1,2026080700,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080700,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080700,Vasquez-Beggs residual HGB,pooled,0.0568943746465567
+purged_exact_v1,2026080700,Vasquez-Beggs residual HGB,region_equal,0.05226710562979525
+purged_exact_v1,2026080701,Direct HGB,pooled,0.06606268396580366
+purged_exact_v1,2026080701,Direct HGB,region_equal,0.05955843133319502
+purged_exact_v1,2026080701,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080701,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080701,Formula-mean residual HGB,pooled,0.043487170858063674
+purged_exact_v1,2026080701,Formula-mean residual HGB,region_equal,0.04254391280757887
+purged_exact_v1,2026080701,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080701,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080701,Glaso residual HGB,pooled,0.04276751746331927
+purged_exact_v1,2026080701,Glaso residual HGB,region_equal,0.04313359820161825
+purged_exact_v1,2026080701,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080701,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080701,Standing residual HGB,pooled,0.04349991670804919
+purged_exact_v1,2026080701,Standing residual HGB,region_equal,0.041671185554314524
+purged_exact_v1,2026080701,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080701,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080701,Vasquez-Beggs residual HGB,pooled,0.055950028073122104
+purged_exact_v1,2026080701,Vasquez-Beggs residual HGB,region_equal,0.04984420592610749
+purged_exact_v1,2026080702,Direct HGB,pooled,0.06664606312613382
+purged_exact_v1,2026080702,Direct HGB,region_equal,0.059992487538804734
+purged_exact_v1,2026080702,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080702,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080702,Formula-mean residual HGB,pooled,0.04310533595049438
+purged_exact_v1,2026080702,Formula-mean residual HGB,region_equal,0.042881372371204055
+purged_exact_v1,2026080702,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080702,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080702,Glaso residual HGB,pooled,0.04188386342747736
+purged_exact_v1,2026080702,Glaso residual HGB,region_equal,0.04294423364070238
+purged_exact_v1,2026080702,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080702,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080702,Standing residual HGB,pooled,0.043870795145149806
+purged_exact_v1,2026080702,Standing residual HGB,region_equal,0.043620627266896674
+purged_exact_v1,2026080702,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080702,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080702,Vasquez-Beggs residual HGB,pooled,0.056403986671676835
+purged_exact_v1,2026080702,Vasquez-Beggs residual HGB,region_equal,0.050423512880596474
+purged_exact_v1,2026080703,Direct HGB,pooled,0.06549475321100963
+purged_exact_v1,2026080703,Direct HGB,region_equal,0.059005888892690504
+purged_exact_v1,2026080703,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080703,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080703,Formula-mean residual HGB,pooled,0.045470891372665724
+purged_exact_v1,2026080703,Formula-mean residual HGB,region_equal,0.044935810256893666
+purged_exact_v1,2026080703,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080703,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080703,Glaso residual HGB,pooled,0.04339267155404415
+purged_exact_v1,2026080703,Glaso residual HGB,region_equal,0.0436218198774874
+purged_exact_v1,2026080703,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080703,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080703,Standing residual HGB,pooled,0.04349511682820064
+purged_exact_v1,2026080703,Standing residual HGB,region_equal,0.04341658367465595
+purged_exact_v1,2026080703,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080703,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080703,Vasquez-Beggs residual HGB,pooled,0.05873364072554267
+purged_exact_v1,2026080703,Vasquez-Beggs residual HGB,region_equal,0.05350359076797223
+purged_exact_v1,2026080704,Direct HGB,pooled,0.06717343068590689
+purged_exact_v1,2026080704,Direct HGB,region_equal,0.05907830283771965
+purged_exact_v1,2026080704,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080704,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080704,Formula-mean residual HGB,pooled,0.0454970275276957
+purged_exact_v1,2026080704,Formula-mean residual HGB,region_equal,0.04306591619206693
+purged_exact_v1,2026080704,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080704,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080704,Glaso residual HGB,pooled,0.04320374703845955
+purged_exact_v1,2026080704,Glaso residual HGB,region_equal,0.04308147865850728
+purged_exact_v1,2026080704,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080704,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080704,Standing residual HGB,pooled,0.042327946676333016
+purged_exact_v1,2026080704,Standing residual HGB,region_equal,0.041451547089705054
+purged_exact_v1,2026080704,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080704,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080704,Vasquez-Beggs residual HGB,pooled,0.05865930212616192
+purged_exact_v1,2026080704,Vasquez-Beggs residual HGB,region_equal,0.05024200427551867
+purged_exact_v1,2026080705,Direct HGB,pooled,0.06825765242620303
+purged_exact_v1,2026080705,Direct HGB,region_equal,0.06079285270469711
+purged_exact_v1,2026080705,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080705,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080705,Formula-mean residual HGB,pooled,0.044560356877087516
+purged_exact_v1,2026080705,Formula-mean residual HGB,region_equal,0.044456081183883264
+purged_exact_v1,2026080705,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080705,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080705,Glaso residual HGB,pooled,0.04423238513023293
+purged_exact_v1,2026080705,Glaso residual HGB,region_equal,0.044705827699797446
+purged_exact_v1,2026080705,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080705,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080705,Standing residual HGB,pooled,0.042398348652320075
+purged_exact_v1,2026080705,Standing residual HGB,region_equal,0.04217545954374681
+purged_exact_v1,2026080705,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080705,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080705,Vasquez-Beggs residual HGB,pooled,0.06049031013596121
+purged_exact_v1,2026080705,Vasquez-Beggs residual HGB,region_equal,0.05452065219711667
+purged_exact_v1,2026080706,Direct HGB,pooled,0.06606200323991904
+purged_exact_v1,2026080706,Direct HGB,region_equal,0.06039235505828743
+purged_exact_v1,2026080706,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080706,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080706,Formula-mean residual HGB,pooled,0.04458153605014666
+purged_exact_v1,2026080706,Formula-mean residual HGB,region_equal,0.044095683442980704
+purged_exact_v1,2026080706,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080706,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080706,Glaso residual HGB,pooled,0.04239176498578385
+purged_exact_v1,2026080706,Glaso residual HGB,region_equal,0.04355168397265663
+purged_exact_v1,2026080706,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080706,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080706,Standing residual HGB,pooled,0.0438390793375804
+purged_exact_v1,2026080706,Standing residual HGB,region_equal,0.0428180921742842
+purged_exact_v1,2026080706,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080706,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080706,Vasquez-Beggs residual HGB,pooled,0.06091301901789471
+purged_exact_v1,2026080706,Vasquez-Beggs residual HGB,region_equal,0.05330586930856116
+purged_exact_v1,2026080707,Direct HGB,pooled,0.06799311114840768
+purged_exact_v1,2026080707,Direct HGB,region_equal,0.0609983827610836
+purged_exact_v1,2026080707,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080707,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080707,Formula-mean residual HGB,pooled,0.04409837417812163
+purged_exact_v1,2026080707,Formula-mean residual HGB,region_equal,0.04356339322242169
+purged_exact_v1,2026080707,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080707,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080707,Glaso residual HGB,pooled,0.041978248779835824
+purged_exact_v1,2026080707,Glaso residual HGB,region_equal,0.04288827583909717
+purged_exact_v1,2026080707,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080707,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080707,Standing residual HGB,pooled,0.042274392450563934
+purged_exact_v1,2026080707,Standing residual HGB,region_equal,0.04159449608485587
+purged_exact_v1,2026080707,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080707,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080707,Vasquez-Beggs residual HGB,pooled,0.059754072120004185
+purged_exact_v1,2026080707,Vasquez-Beggs residual HGB,region_equal,0.05284547409821839
+purged_exact_v1,2026080708,Direct HGB,pooled,0.06321878147424445
+purged_exact_v1,2026080708,Direct HGB,region_equal,0.0595017601633786
+purged_exact_v1,2026080708,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080708,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080708,Formula-mean residual HGB,pooled,0.04419169140391081
+purged_exact_v1,2026080708,Formula-mean residual HGB,region_equal,0.042968466329859366
+purged_exact_v1,2026080708,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080708,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080708,Glaso residual HGB,pooled,0.04353331794825805
+purged_exact_v1,2026080708,Glaso residual HGB,region_equal,0.042782847665653725
+purged_exact_v1,2026080708,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080708,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080708,Standing residual HGB,pooled,0.04397230377313147
+purged_exact_v1,2026080708,Standing residual HGB,region_equal,0.04190660367786919
+purged_exact_v1,2026080708,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080708,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080708,Vasquez-Beggs residual HGB,pooled,0.05672353707307544
+purged_exact_v1,2026080708,Vasquez-Beggs residual HGB,region_equal,0.05174315205005801
+purged_exact_v1,2026080709,Direct HGB,pooled,0.06493384027404735
+purged_exact_v1,2026080709,Direct HGB,region_equal,0.058509326309355895
+purged_exact_v1,2026080709,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080709,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080709,Formula-mean residual HGB,pooled,0.04333507158720949
+purged_exact_v1,2026080709,Formula-mean residual HGB,region_equal,0.043345281851205036
+purged_exact_v1,2026080709,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080709,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080709,Glaso residual HGB,pooled,0.042799156761183364
+purged_exact_v1,2026080709,Glaso residual HGB,region_equal,0.043115998019481204
+purged_exact_v1,2026080709,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080709,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080709,Standing residual HGB,pooled,0.04365495759928909
+purged_exact_v1,2026080709,Standing residual HGB,region_equal,0.04256316374837285
+purged_exact_v1,2026080709,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080709,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080709,Vasquez-Beggs residual HGB,pooled,0.05732727470201861
+purged_exact_v1,2026080709,Vasquez-Beggs residual HGB,region_equal,0.05149417088832273
+purged_exact_v1,2026080710,Direct HGB,pooled,0.065414185904074
+purged_exact_v1,2026080710,Direct HGB,region_equal,0.05763773328773535
+purged_exact_v1,2026080710,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080710,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080710,Formula-mean residual HGB,pooled,0.044573750289070214
+purged_exact_v1,2026080710,Formula-mean residual HGB,region_equal,0.04327163567437163
+purged_exact_v1,2026080710,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080710,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080710,Glaso residual HGB,pooled,0.04306911378790087
+purged_exact_v1,2026080710,Glaso residual HGB,region_equal,0.04246234580146575
+purged_exact_v1,2026080710,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080710,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080710,Standing residual HGB,pooled,0.04330167618478834
+purged_exact_v1,2026080710,Standing residual HGB,region_equal,0.04192016071363669
+purged_exact_v1,2026080710,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080710,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080710,Vasquez-Beggs residual HGB,pooled,0.05703540516807354
+purged_exact_v1,2026080710,Vasquez-Beggs residual HGB,region_equal,0.05187401646460171
+purged_exact_v1,2026080711,Direct HGB,pooled,0.06431918356927138
+purged_exact_v1,2026080711,Direct HGB,region_equal,0.05700980866524083
+purged_exact_v1,2026080711,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080711,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080711,Formula-mean residual HGB,pooled,0.0433895155303996
+purged_exact_v1,2026080711,Formula-mean residual HGB,region_equal,0.04290665948298919
+purged_exact_v1,2026080711,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080711,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080711,Glaso residual HGB,pooled,0.04227713348550751
+purged_exact_v1,2026080711,Glaso residual HGB,region_equal,0.042920167071274364
+purged_exact_v1,2026080711,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080711,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080711,Standing residual HGB,pooled,0.042519708738820175
+purged_exact_v1,2026080711,Standing residual HGB,region_equal,0.04115925514994265
+purged_exact_v1,2026080711,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080711,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080711,Vasquez-Beggs residual HGB,pooled,0.05865096542081145
+purged_exact_v1,2026080711,Vasquez-Beggs residual HGB,region_equal,0.052031443257438074
+purged_exact_v1,2026080712,Direct HGB,pooled,0.06327445693745744
+purged_exact_v1,2026080712,Direct HGB,region_equal,0.05730522727439471
+purged_exact_v1,2026080712,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080712,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080712,Formula-mean residual HGB,pooled,0.043882539114796185
+purged_exact_v1,2026080712,Formula-mean residual HGB,region_equal,0.0433962259875243
+purged_exact_v1,2026080712,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080712,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080712,Glaso residual HGB,pooled,0.04544596054275888
+purged_exact_v1,2026080712,Glaso residual HGB,region_equal,0.045327965371635616
+purged_exact_v1,2026080712,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080712,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080712,Standing residual HGB,pooled,0.04457736988895613
+purged_exact_v1,2026080712,Standing residual HGB,region_equal,0.04262115110435828
+purged_exact_v1,2026080712,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080712,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080712,Vasquez-Beggs residual HGB,pooled,0.05341413717877676
+purged_exact_v1,2026080712,Vasquez-Beggs residual HGB,region_equal,0.049435892998605416
+purged_exact_v1,2026080713,Direct HGB,pooled,0.06020720395233391
+purged_exact_v1,2026080713,Direct HGB,region_equal,0.05497828050282824
+purged_exact_v1,2026080713,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080713,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080713,Formula-mean residual HGB,pooled,0.042526835950691844
+purged_exact_v1,2026080713,Formula-mean residual HGB,region_equal,0.04073041769808288
+purged_exact_v1,2026080713,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080713,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080713,Glaso residual HGB,pooled,0.04410527339595923
+purged_exact_v1,2026080713,Glaso residual HGB,region_equal,0.042976926689119704
+purged_exact_v1,2026080713,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080713,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080713,Standing residual HGB,pooled,0.042434512242405506
+purged_exact_v1,2026080713,Standing residual HGB,region_equal,0.04053530223214739
+purged_exact_v1,2026080713,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080713,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080713,Vasquez-Beggs residual HGB,pooled,0.05294711922963219
+purged_exact_v1,2026080713,Vasquez-Beggs residual HGB,region_equal,0.04838171154802216
+purged_exact_v1,2026080714,Direct HGB,pooled,0.06563338078389853
+purged_exact_v1,2026080714,Direct HGB,region_equal,0.059789252572719644
+purged_exact_v1,2026080714,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080714,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080714,Formula-mean residual HGB,pooled,0.045253691337959964
+purged_exact_v1,2026080714,Formula-mean residual HGB,region_equal,0.04543910552619856
+purged_exact_v1,2026080714,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080714,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080714,Glaso residual HGB,pooled,0.0447930676845474
+purged_exact_v1,2026080714,Glaso residual HGB,region_equal,0.04531627642771455
+purged_exact_v1,2026080714,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080714,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080714,Standing residual HGB,pooled,0.044029290043352924
+purged_exact_v1,2026080714,Standing residual HGB,region_equal,0.04281014173795099
+purged_exact_v1,2026080714,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080714,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080714,Vasquez-Beggs residual HGB,pooled,0.060098012064457786
+purged_exact_v1,2026080714,Vasquez-Beggs residual HGB,region_equal,0.05394079702923842
+purged_exact_v1,2026080715,Direct HGB,pooled,0.06323050594736339
+purged_exact_v1,2026080715,Direct HGB,region_equal,0.05579472748241613
+purged_exact_v1,2026080715,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080715,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080715,Formula-mean residual HGB,pooled,0.044542993936414824
+purged_exact_v1,2026080715,Formula-mean residual HGB,region_equal,0.043675165247047676
+purged_exact_v1,2026080715,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080715,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080715,Glaso residual HGB,pooled,0.044199328843987355
+purged_exact_v1,2026080715,Glaso residual HGB,region_equal,0.04356715296219785
+purged_exact_v1,2026080715,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080715,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080715,Standing residual HGB,pooled,0.042805658349848855
+purged_exact_v1,2026080715,Standing residual HGB,region_equal,0.04173771034313199
+purged_exact_v1,2026080715,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080715,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080715,Vasquez-Beggs residual HGB,pooled,0.05624096326030719
+purged_exact_v1,2026080715,Vasquez-Beggs residual HGB,region_equal,0.051272312417717306
+purged_exact_v1,2026080716,Direct HGB,pooled,0.06373951850215358
+purged_exact_v1,2026080716,Direct HGB,region_equal,0.057657830674069155
+purged_exact_v1,2026080716,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080716,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080716,Formula-mean residual HGB,pooled,0.0449443953081529
+purged_exact_v1,2026080716,Formula-mean residual HGB,region_equal,0.044734232538888724
+purged_exact_v1,2026080716,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080716,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080716,Glaso residual HGB,pooled,0.04499187983405032
+purged_exact_v1,2026080716,Glaso residual HGB,region_equal,0.04570083535354
+purged_exact_v1,2026080716,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080716,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080716,Standing residual HGB,pooled,0.0433938203418676
+purged_exact_v1,2026080716,Standing residual HGB,region_equal,0.043680618010074286
+purged_exact_v1,2026080716,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080716,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080716,Vasquez-Beggs residual HGB,pooled,0.055091535137805916
+purged_exact_v1,2026080716,Vasquez-Beggs residual HGB,region_equal,0.051342150505825954
+purged_exact_v1,2026080717,Direct HGB,pooled,0.06622569117355344
+purged_exact_v1,2026080717,Direct HGB,region_equal,0.059671549838457225
+purged_exact_v1,2026080717,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080717,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080717,Formula-mean residual HGB,pooled,0.04338152317700139
+purged_exact_v1,2026080717,Formula-mean residual HGB,region_equal,0.044268779790137186
+purged_exact_v1,2026080717,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080717,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080717,Glaso residual HGB,pooled,0.04465951478266635
+purged_exact_v1,2026080717,Glaso residual HGB,region_equal,0.04567959703615665
+purged_exact_v1,2026080717,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080717,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080717,Standing residual HGB,pooled,0.0446967602501961
+purged_exact_v1,2026080717,Standing residual HGB,region_equal,0.043118944958523364
+purged_exact_v1,2026080717,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080717,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080717,Vasquez-Beggs residual HGB,pooled,0.059551539080941115
+purged_exact_v1,2026080717,Vasquez-Beggs residual HGB,region_equal,0.052965783952538
+purged_exact_v1,2026080718,Direct HGB,pooled,0.06815795651154499
+purged_exact_v1,2026080718,Direct HGB,region_equal,0.06017254515720225
+purged_exact_v1,2026080718,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080718,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080718,Formula-mean residual HGB,pooled,0.04462508799763159
+purged_exact_v1,2026080718,Formula-mean residual HGB,region_equal,0.043458064729583606
+purged_exact_v1,2026080718,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080718,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080718,Glaso residual HGB,pooled,0.04252453592091617
+purged_exact_v1,2026080718,Glaso residual HGB,region_equal,0.04284761870963889
+purged_exact_v1,2026080718,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080718,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080718,Standing residual HGB,pooled,0.043846750958177805
+purged_exact_v1,2026080718,Standing residual HGB,region_equal,0.04231167627390433
+purged_exact_v1,2026080718,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080718,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080718,Vasquez-Beggs residual HGB,pooled,0.060767626446739505
+purged_exact_v1,2026080718,Vasquez-Beggs residual HGB,region_equal,0.052944410307245476
+purged_exact_v1,2026080719,Direct HGB,pooled,0.06548722610340531
+purged_exact_v1,2026080719,Direct HGB,region_equal,0.05998077456329889
+purged_exact_v1,2026080719,Formula-mean,pooled,0.057633257171671906
+purged_exact_v1,2026080719,Formula-mean,region_equal,0.04977580069285455
+purged_exact_v1,2026080719,Formula-mean residual HGB,pooled,0.045003502580608
+purged_exact_v1,2026080719,Formula-mean residual HGB,region_equal,0.04513086708787868
+purged_exact_v1,2026080719,Glaso,pooled,0.06171039055269178
+purged_exact_v1,2026080719,Glaso,region_equal,0.05469339309365275
+purged_exact_v1,2026080719,Glaso residual HGB,pooled,0.0457887589366261
+purged_exact_v1,2026080719,Glaso residual HGB,region_equal,0.04613995991140467
+purged_exact_v1,2026080719,Standing,pooled,0.04465344828416566
+purged_exact_v1,2026080719,Standing,region_equal,0.046002427689273276
+purged_exact_v1,2026080719,Standing residual HGB,pooled,0.044308251376528544
+purged_exact_v1,2026080719,Standing residual HGB,region_equal,0.04300203053394147
+purged_exact_v1,2026080719,Vasquez-Beggs,pooled,0.0891580522745841
+purged_exact_v1,2026080719,Vasquez-Beggs,region_equal,0.0773624048181783
+purged_exact_v1,2026080719,Vasquez-Beggs residual HGB,pooled,0.05492679851250807
+purged_exact_v1,2026080719,Vasquez-Beggs residual HGB,region_equal,0.05115794693700697

@@ -1,0 +1,6 @@
+quantity,lower_protection,below_threshold,equal_threshold,records,minimum,maximum
+oil_specific_gravity,0.2,0,0,896,0.752659574,0.940824468
+gas_specific_gravity,0.05,0,0,896,0.589,3.4445
+Glaso_reported_GOR,0.001,0,0,896,13.0,3533.0
+Standing_factor,0.0,0,0,896,158.05101886054268,3759.4918007513274
+Glaso_log_argument,1e-06,0,0,896,130.07650974449814,3668.3747480570605

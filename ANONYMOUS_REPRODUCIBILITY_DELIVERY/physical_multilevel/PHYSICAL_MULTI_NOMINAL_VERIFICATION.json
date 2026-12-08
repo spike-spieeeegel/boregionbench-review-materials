@@ -1,0 +1,82 @@
+{
+  "new_fits": 0,
+  "reused_point_models": 8,
+  "new_split_or_selection": false,
+  "nominal_levels": [
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "cell_method_level_cases": 128,
+  "existing_nominal_090_cases_reproduced": 32,
+  "nominal_090_endpoint_maximum_difference": 0.0,
+  "unchanged_default_setting": {
+    "name": "default",
+    "api": [
+      30,
+      40
+    ],
+    "temperature": [
+      180,
+      240
+    ],
+    "min_n": 20,
+    "ood_quantile": 0.01
+  },
+  "tau": 20,
+  "frozen_formula_source_sha256": "268db40cda11d2a0fde21efb498d05edc96a8bc03de95ddf8a8200f6909f68f1",
+  "data_sha256": "a565d42ecc03f071ab67fb43cc97db2a1654c7cf699ad7723c307a4e7c0fbf65",
+  "source_predictions": [
+    {
+      "cell": "Heavy/Cool",
+      "prediction_cache": "physical_predictions/045A5E4CA945F5570B7005E25756F90359997ECD23903A69F092252CC485B802",
+      "record_sha256": "39fc27161d6b049a1ead8a6301755be477ab714852daa7644e9382f71d2a75ed",
+      "prediction_sha256": "f7677a615245004627b9f464cbd152b270d072059c2bc3b5a84a684e088e43e2"
+    },
+    {
+      "cell": "Heavy/Warm",
+      "prediction_cache": "physical_predictions/42765086B03780FD5C21024F893BB9ACCFF87701850F2662115B99B3FEBE4CD4",
+      "record_sha256": "3ae66b004716bc8c86f4cb31ec4a74a7284d626aca06bc721d05d79c880f084f",
+      "prediction_sha256": "d3129d9c1eb95db85fd0b9b33b5f99799cd0712c8263a7a741175307df5e3e19"
+    },
+    {
+      "cell": "Light/Cool",
+      "prediction_cache": "physical_predictions/CE1076EBBF48292307B297B649FB78BC5A760E6E282DA564275D482B9D38D932",
+      "record_sha256": "d764c00b1299fc8ae4f92b1f4b69c3935bdbc058681d3ebbce059bc4e8a7ce69",
+      "prediction_sha256": "5cf938c1bb1e04dab9b902fca85eb18aa7a45b914caf277106a8c6b8bac59038"
+    },
+    {
+      "cell": "Light/Hot",
+      "prediction_cache": "physical_predictions/82FBDCC34E2062844503C96DB6E7B9A3FCC0F00C64910CB835CEC76C1B129CD5",
+      "record_sha256": "1e8abe5d89b9ab0a1d1e7e38789d00ea61a0791e91aabb483ab29c6481fcb04b",
+      "prediction_sha256": "e8ee5fa72953f7056e01c3a65c9893a15f512cc465f7e821d26ba6590eda6bb1"
+    },
+    {
+      "cell": "Light/Warm",
+      "prediction_cache": "physical_predictions/6D2B654FEE0FE9606B2AE895584F59E953CF99A69A7D9FB4401A89585D03EE36",
+      "record_sha256": "eaa684365d4b6fc12bcb2feef121d19e85fa48a335e22662641bbe8feb9a8aac",
+      "prediction_sha256": "38705cb7c9a117ad0bc950085a8469bda83a61cab31cf3bb91db13ffdd25b4c9"
+    },
+    {
+      "cell": "Medium/Cool",
+      "prediction_cache": "physical_predictions/7F956A821C1BF4B1536A47DC832097175035F24A1E31404F6B6EE343709AE740",
+      "record_sha256": "cea1214b3544717bacad8aaf21a618e99c0e202b2a55cefd1e2cda24a72a5ac0",
+      "prediction_sha256": "13cb0383c7457b8ab49e092cc5cc2b1de30c12f392da9a44c1d231dd5b76fd9d"
+    },
+    {
+      "cell": "Medium/Hot",
+      "prediction_cache": "physical_predictions/2C7E39CD9C87D91B380BC3F7B6C73BC155DAE7C073DDE048A8245D9FDC49BA34",
+      "record_sha256": "6691aec55084ebb9fea4f9450d4cd6557db0f556bf104c09a27ae556b66dd5e2",
+      "prediction_sha256": "2eb4abaf8846ae3ad70bc9edfb92e98bbfb69de8efadefc657e4161c56dbf301"
+    },
+    {
+      "cell": "Medium/Warm",
+      "prediction_cache": "physical_predictions/7CC19D47AB358DAF1231A56DF21B354077BA00F9DBA1966DD99CB7EC793F5412",
+      "record_sha256": "3f87de0501eb7a5a737a0e143b64af0054c39396b2c794616e097b0842d7df97",
+      "prediction_sha256": "4d5fac6ab12dc995524c751e3beab642895109495bdb26f1ee522fbbe84c4bde"
+    }
+  ],
+  "width_decreases_between_levels": [],
+  "scope": "Within-compilation calibration diagnostics, not independent external validation"
+}

@@ -1,0 +1,39 @@
+{
+  "C3_records": 92,
+  "five_fields": 90,
+  "four_fields_gas_glyph": 2,
+  "ambiguous_records": [
+    "Africa:298",
+    "Africa:324"
+  ],
+  "Pb_range_psia": [
+    60.0,
+    6358.0
+  ],
+  "max_API_rounding_difference": 1.0199447331160627e-07,
+  "combined_A3_C3_five_fields": 335,
+  "pages": {
+    "C3_PDF": [
+      450,
+      451,
+      452,
+      453
+    ],
+    "C3_printed": [
+      423,
+      424,
+      425,
+      426
+    ],
+    "measurement_definition_PDF": 176,
+    "sample_count_PDF": 168,
+    "data_count_PDF": 178,
+    "nomenclature_PDF": [
+      352,
+      353,
+      354
+    ]
+  },
+  "measurement": "C3 total Rp, dissolved/total gamma_g, stock-tank API, reservoir Tr, observed Bobf and observed Pb",
+  "source_sha256": "26d8fd97f3b2092864e53208ac05eb1d7ec4ff6e564714f7821cc910193071c5"
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "fixed_point",
+  "protocol": "purged_exact_v1",
+  "split_seed": 2026080700,
+  "model_seed": 2026081700,
+  "region": "Middle East (a)",
+  "method": "Direct HGB",
+  "config": {
+    "max_iter": 120,
+    "learning_rate": 0.045,
+    "max_leaf_nodes": 11,
+    "l2_regularization": 0.12
+  },
+  "data_sha256": "A565D42ECC03F071AB67FB43CC97DB2A1654C7CF699AD7723C307A4E7C0FBF65",
+  "manifest_sha256": "58EDDAD69ECD34FD9819072ECFA385A36327B1C5A5A3771382469E14BA542381",
+  "roles_file": "roles/purged_exact_v1/split_2026080700/model_2026081700/Middle_East_a.json",
+  "roles_sha256": "0E0BAFF950491D1CDE5666B47B07412BB6EAB5F28721B0A689AC31A4B62BEC6B",
+  "features": [
+    "rs_ft3_bl",
+    "oil_relative_density",
+    "gas_relative_density",
+    "temperature_f",
+    "derived_api"
+  ],
+  "feature_definition": "four original inputs plus API=141.5/max(oil_sg,0.2)-131.5; no additional measurements",
+  "prediction_floor": 1.0,
+  "execution_code": {
+    "core": "A78ED6BE627F7FC2279B5275DA5103DC2D4B3CFC37E24435DB6717392DC07A34",
+    "driver": "152148720AA271AC671E85870F21D22BCAD0943CB85CA728093B5AC77255C2DE",
+    "frozen_paper04": "0C5012C223993F5254F8C6457D8451A8EB88E8253B43C34EF0DD4C6D4AF85A47",
+    "frozen_common": "E5550E55F6206C973FB6CD9EC79F574C5E0CC4D9F70F80BF846F8548309C0099"
+  },
+  "environment": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.13.0",
+      "scikit-learn": "1.7.1",
+      "joblib": "1.4.2",
+      "threadpoolctl": "3.5.0",
+      "catboost": "1.2.8",
+      "xgboost": "3.1.2"
+    },
+    "threads": 1
+  },
+  "cache_key": "478B7F9E6C89457AB5EF9B19A560EDB6814F1A4D35F16D8EF13B834D8944C378",
+  "origin": "EXEC02_purged_verified",
+  "actual_fits": 0,
+  "seconds": 0,
+  "prediction_sha256": "A0CB42D29EF2CE46D174B92A613F46814568DD850AA7907C7575F58F37DDD00F",
+  "source_prediction_sha256": "2723A760E4CB49A2AD593701B2F58F80ED8E62FD81E719FD253C2E3C2DCCFE16",
+  "source_record_sha256": "0E2668E3DD3BBDB8BB729476D1D6574C24BD6D8D9802235A964CA560A98C0B4F"
+}
